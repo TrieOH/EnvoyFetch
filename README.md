@@ -1,4 +1,4 @@
-# NodeFetch
+# EnvoyFetch
 
 A collection of utilities for making robust and typed HTTP requests in Node.js. This project provides a flexible `FetchClient` with support for custom response envelopes, timeouts, and middleware adapters, as well as a lightweight `simpleFetch` for one-off requests.
 
